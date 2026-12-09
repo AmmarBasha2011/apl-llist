@@ -1,20 +1,20 @@
 {
-  "name": "llist",
-  "package": "llist",
-  "version": "1.0.0",
-  "title": "مكتبة llist — مكتبة llist للغة APL للغة APL",
-  "description": "مكتبة llist للغة APL. كلمات عربية للغة APL تلف حزمة llist.",
-  "entry": "llist_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "llist"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "llist"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-llist"
+ "name": "llist",
+ "package": "llist",
+ "version": "1.0.0",
+ "title": "مكتبة llist للغة APL",
+ "description": "مكتبة llist للغة APL. كلمات عربية للغة APL تلف حزمة llist.",
+ "entry": "llist_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "llist"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "llist"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-llist"
 }
