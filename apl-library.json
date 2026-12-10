@@ -3,7 +3,7 @@
  "package": "llist",
  "version": "1.0.0",
  "title": "مكتبة llist للغة APL",
- "description": "مكتبة llist للغة APL. كلمات عربية للغة APL تلف حزمة llist.",
+ "description": "قوائم مترابطة في بايثون بأسماء عربية: الإضافة والإدراج المزدوج.",
  "entry": "llist_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
